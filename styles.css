@@ -125,3 +125,20 @@ header h1 {
     border-radius: 4px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
+
+/* Para pantallas de 768px o más */
+@media all and (min-width: 768px) {
+    .contenedor {
+        flex-direction: row;
+        gap: 48px;
+        padding: 40px 24px;
+    }
+
+    .contenedor .bombo {
+        margin-top: 0;
+    }
+
+    .contenedor .resultado {
+        width: auto;
+    }
+}

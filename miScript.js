@@ -21,16 +21,21 @@ function f_generarCombinacion() {
 
 // Función para pintar la combinación en el contenedor
 function f_pintarCombinacion() { 
-
     const combinacion = f_generarCombinacion();
 
     const bolas = document.getElementById("bolas");
     bolas.innerHTML = "";
 
-    for(let i = 0; i < combinacion.length; i++){
-        const bola = document.createElement("div");
-        bola.classList.add("bola");
-        bola.textContent = combinacion[i];
-        bolas.appendChild(bola);
-    }
+    const radios = document.querySelector(".radios");
+    radios.classList.add("girar");
+    setTimeout(function () {
+        radios.classList.remove("girar");
+
+        for(let i = 0; i < combinacion.length; i++){
+            const bola = document.createElement("div");
+            bola.classList.add("bola");
+            bola.textContent = combinacion[i];
+            bolas.appendChild(bola);
+        }
+    }, 2000); // 2s, tiempo que dura la animación "girar" en el CSS
 }

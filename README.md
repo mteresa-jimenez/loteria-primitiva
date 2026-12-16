@@ -13,12 +13,10 @@ Ejercicio evaluable de desarrollo web con HTML, CSS y JavaScript.
 Antes de programar, diseñé la interfaz con mockups hechos en **Balsamiq**, y la aplicación sigue esos diseños. Hice dos versiones: una para móvil y otra para escritorio.
 
 ### Móvil
-
-<!-- Pega aquí el mockup de móvil -->
+<img width="334" height="524" alt="Captura de pantalla 2026-12-16 a las 1 10 37" src="https://github.com/user-attachments/assets/5328e41d-95d5-4c52-8869-2a8bc5e7bd25" />
 
 ### Escritorio
-
-<!-- Pega aquí el mockup de escritorio -->
+<img width="815" height="428" alt="Captura de pantalla 2026-12-16 a las 1 04 16" src="https://github.com/user-attachments/assets/80ba2f1c-8004-4bc8-83dc-581a8c6c3618" />
 
 ## Cómo funciona la aplicación
 

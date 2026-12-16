@@ -2,6 +2,32 @@
 
 Ejercicio evaluable de desarrollo web con HTML, CSS y JavaScript.
 
+🌐 **Web publicada:** [http://tarealoteria-teresa.atwebpages.com/](http://tarealoteria-teresa.atwebpages.com/)
+
+La aplicación está publicada en el hosting gratuito de **AwardSpace**; los archivos se subieron al servidor por FTP con **FileZilla**.
+
+## Análisis con Google PageSpeed Insights
+
+Pasé la web publicada por **Google PageSpeed Insights** y corregí los problemas de accesibilidad que señalaba.
+
+### Primer análisis: problemas detectados
+
+| Comentario de PageSpeed | Cambio realizado |
+|---|---|
+| *El documento no tiene un punto de referencia principal.* | Cambié el `<div class="contenedor">` por una etiqueta `<main class="contenedor">`, que marca el contenido principal de la página. |
+| *Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.* | Cambié el color de fondo de la página (`#d5d5d7`) y el del botón (`rgb(8, 8, 43)`), para que el texto blanco contraste más. |
+
+### Resultado
+
+| | Accesibilidad |
+|---|---|
+| Primer análisis | 86 |
+| Segundo análisis (con todos los cambios) | **100** |
+
+Además, añadí el atributo `lang="es"` a la etiqueta `<html>` para indicar que la página está en español.
+
+<!-- Captura del segundo análisis -->
+
 ## Enunciado
 
 > **Caso práctico: Aplicación web para el sorteo de la Lotería Primitiva**

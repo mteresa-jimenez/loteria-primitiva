@@ -65,4 +65,8 @@ Pasé la web publicada por **Google PageSpeed Insights** y corregí los problema
 | Primer análisis | 86 |
 | Segundo análisis (con todos los cambios) | **100** |
 
+Primer análisis:
+<img width="996" height="202" alt="Captura de pantalla 2026-12-16 a las 22 31 42" src="https://github.com/user-attachments/assets/66c5a7bd-be8e-49d9-b9fd-59c867970dd3" />
+
+Segundo análisis:
 <img width="1000" height="211" alt="Captura de pantalla 2026-12-16 a las 23 08 26" src="https://github.com/user-attachments/assets/9ba8e9de-9683-4eb9-b776-1e2d23bd9078" />

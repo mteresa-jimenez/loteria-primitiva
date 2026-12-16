@@ -2,32 +2,6 @@
 
 Ejercicio evaluable de desarrollo web con HTML, CSS y JavaScript.
 
-🌐 **Web publicada:** [http://tarealoteria-teresa.atwebpages.com/](http://tarealoteria-teresa.atwebpages.com/)
-
-La aplicación está publicada en el hosting gratuito de **AwardSpace**; los archivos se subieron al servidor por FTP con **FileZilla**.
-
-## Análisis con Google PageSpeed Insights
-
-Pasé la web publicada por **Google PageSpeed Insights** y corregí los problemas de accesibilidad que señalaba.
-
-### Primer análisis: problemas detectados
-
-| Comentario de PageSpeed | Cambio realizado |
-|---|---|
-| *El documento no tiene un punto de referencia principal.* | Cambié el `<div class="contenedor">` por una etiqueta `<main class="contenedor">`, que marca el contenido principal de la página. |
-| *Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.* | Cambié el color de fondo de la página (`#d5d5d7`) y el del botón (`rgb(8, 8, 43)`), para que el texto blanco contraste más. |
-
-### Resultado
-
-| | Accesibilidad |
-|---|---|
-| Primer análisis | 86 |
-| Segundo análisis (con todos los cambios) | **100** |
-
-Además, añadí el atributo `lang="es"` a la etiqueta `<html>` para indicar que la página está en español.
-
-<!-- Captura del segundo análisis -->
-
 ## Enunciado
 
 > **Caso práctico: Aplicación web para el sorteo de la Lotería Primitiva**
@@ -46,7 +20,7 @@ Antes de programar, diseñé la interfaz con mockups hechos en **Balsamiq**, y l
 
 ## Cómo funciona la aplicación
 
-1. Al abrir la página se muestra el bombo vacío y el botón **"Generar nueva combinacion"**.
+1. Al abrir la página se muestra el bombo parado, sin bolas, y el botón **"Generar nueva combinacion"**.
 2. Al pulsar el botón, el bombo gira durante 2 segundos y va frenando poco a poco hasta pararse.
 3. Cuando el bombo se para, aparecen las 6 bolas con la combinación ordenada de menor a mayor.
 4. Cada vez que se pulsa el botón se borra la combinación anterior y se genera una nueva.
@@ -65,22 +39,30 @@ Antes de programar, diseñé la interfaz con mockups hechos en **Balsamiq**, y l
 - **`f_pintarCombinacion()`**: se ejecuta al pulsar el botón. Pide una combinación nueva, borra las bolas anteriores y pone a girar el bombo. Cuando termina el giro, crea una bola por cada número.
 
 ## Diagrama de flujo de `f_generarCombinacion()`
+<img width="549" height="851" alt="Captura de pantalla 2026-12-16 a las 23 51 56" src="https://github.com/user-attachments/assets/d1cabf35-21b0-408a-aa6c-9cb123fe062a" />
 
-```mermaid
-flowchart TD
-    A([Inicio]) --> B[combinacion = lista vacía]
-    B --> C[Generar número aleatorio entre 1 y 49]
-    C --> D[encontrado = false]
-    D --> E{¿El número ya está<br/>en combinacion?}
-    E -- Sí --> F[encontrado = true]
-    E -- No --> G{¿encontrado es false?}
-    F --> G
-    G -- Sí --> H[Añadir número a combinacion]
-    G -- No --> I{¿combinacion tiene<br/>menos de 6 números?}
-    H --> I
-    I -- Sí --> C
-    I -- No --> J[Ordenar combinacion de menor a mayor]
-    J --> K([Devolver combinacion])
-```
+El ejercicio pedía elaborar el diagrama de flujo con RAPTOR. Sin embargo, no he conseguido instalarlo en mi Mac ni hacer funcionar correctamente su versión web. Por eso he utilizado PSeInt, una de las alternativas vistas en clase.
 
-La comprobación de si el número ya está se hace recorriendo la lista con un bucle `for`: si algún elemento es igual al número nuevo, `encontrado` pasa a `true` y ese número se descarta. Como el bucle `do...while` se repite hasta tener 6 números, los repetidos se sustituyen por otros nuevos y nunca hay dos iguales.
+🌐 **Web publicada:** [http://tarealoteria-teresa.atwebpages.com/](http://tarealoteria-teresa.atwebpages.com/)
+
+La aplicación está publicada en el hosting gratuito de **AwardSpace**; los archivos se subieron al servidor por FTP con **FileZilla**.
+
+## Análisis con Google PageSpeed Insights
+
+Pasé la web publicada por **Google PageSpeed Insights** y corregí los problemas de accesibilidad que señalaba.
+
+### Primer análisis: problemas detectados
+
+| Comentario de PageSpeed | Cambio realizado |
+|---|---|
+| *El documento no tiene un punto de referencia principal.* | Cambié el `<div class="contenedor">` por una etiqueta `<main class="contenedor">`, que marca el contenido principal de la página. |
+| *Los colores de fondo y de primer plano no tienen una relación de contraste adecuada.* | Cambié el color de fondo de la página y el del botón. |
+
+### Resultado
+
+| | Accesibilidad |
+|---|---|
+| Primer análisis | 86 |
+| Segundo análisis (con todos los cambios) | **100** |
+
+<img width="1000" height="211" alt="Captura de pantalla 2026-12-16 a las 23 08 26" src="https://github.com/user-attachments/assets/9ba8e9de-9683-4eb9-b776-1e2d23bd9078" />

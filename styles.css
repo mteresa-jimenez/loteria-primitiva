@@ -49,7 +49,7 @@ header h1 {
 }
 
 .contenedor .bombo .tambor .radios.girar {
-    /* Una sola animación: empieza rápido y frena poco a poco hasta pararse */
+    /* Animación cubic-bezier: empieza rápido y frena poco a poco hasta pararse */
     animation: girar 2s cubic-bezier(0.15, 0.6, 0.3, 1) forwards;
 }
 
@@ -65,14 +65,15 @@ header h1 {
     width: 100%;
     height: 4px;
     background: #93c5fd;
-    transform: translateY(-50%);
+    transform: translateY(-50%); /* Para ajustar los radios al centro del tambor */
 }
 
+/* Cada radio se rota 45 grados */
 .radio:nth-child(2) { transform: translateY(-50%) rotate(45deg); }
 .radio:nth-child(3) { transform: translateY(-50%) rotate(90deg); }
 .radio:nth-child(4) { transform: translateY(-50%) rotate(135deg); }
 
-/* Eje central */
+/* Eje, para centrar el eje en el tambor y traerlo al frente (z-index) */
 .eje {
     position: absolute;
     top: 50%;

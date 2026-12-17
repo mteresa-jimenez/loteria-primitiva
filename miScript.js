@@ -28,7 +28,7 @@ function f_pintarCombinacion() {
 
     const radios = document.querySelector(".radios");
     radios.classList.add("girar");
-    setTimeout(function () {
+    setTimeout(function () { // Esperamos a que termine la animación para que aparezcan las bolas
         radios.classList.remove("girar");
 
         for(let i = 0; i < combinacion.length; i++){
